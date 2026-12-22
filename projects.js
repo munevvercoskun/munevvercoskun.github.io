@@ -1,0 +1,41 @@
+// The email shown at the end of the page. Put it between the quotes. While it's empty, the page points to LinkedIn.
+const EMAIL = "";
+
+// The eight pieces of the stone. Change the words here, save, and the site changes.
+// demo = the name of the thing to try (see demos.js). link = [text, web address]. Leave either out if there isn't one.
+const PROJECTS = [
+  { id: "zero-trust-library", title: "zero-trust-library", lead: "My capstone, rebuilt alone and from scratch, with security as the main goal.",
+    points: ["The 2025 original was built by four of us, and it had security gaps I didn't know how to spot. This time I wrote the threat model and API spec before the code.",
+      "Registration works today: passwords are stored as argon2id hashes, and every request is checked against the spec.",
+      "20 automated tests run on every pull request, with a scan of the full git history for secrets."],
+    facts: "TypeScript, Express, PostgreSQL, Docker Compose, GitHub Actions. In progress: login is next.",
+    demo: "register", action: "Try to break it", link: ["Read the code", "https://github.com/munevvercoskun/zero-trust-library"] },
+  { id: "injection-guard", title: "injection-guard", lead: "Teaching a model to spot text that is trying to hijack an AI.",
+    points: ["A prompt injection is a message that sneaks new orders to an AI system. Some are obvious, and the good ones aren't.",
+      "So far I've explored and cleaned the dataset. Next are two simple baselines, a linear SVM and k-NN, so anything fancier has a number to beat."],
+    facts: "Python, scikit-learn. In progress: no results to show yet.", demo: "guard", action: "Can you spot one?" },
+  { id: "machine-learning-labs", title: "Machine learning labs", lead: "Writing the algorithms by hand before letting a library do it.",
+    points: ["I wrote linear regression with batch and mini-batch gradient descent, and k-means clustering, in NumPy.",
+      "Then I ran the scikit-learn versions to compare, and tried different learning rates and numbers of epochs."],
+    facts: "Python, NumPy, pandas, scikit-learn, Matplotlib. Coursework, winter 2024.", demo: "kmeans", action: "Group some points", link: ["Open the notebooks", "https://github.com/munevvercoskun/Digital-Systems"] },
+  { id: "daycare-forecast", title: "Daycare growth forecast", lead: "One week to turn public data into a case investors could follow.",
+    points: ["I charted two successful daycares in the same area, and the local demand for childcare next to its supply.",
+      "Then I ran a growth forecast with a model from my coursework, and presented all of it to potential investors myself."],
+    facts: "Python, Google Colab, Excel, PowerPoint, Canva. Freelance, October 2025." },
+  { id: "public-library-system", title: "Public library system", lead: "A web app for borrowing and returning books, CDs, DVDs and magazines.",
+    points: ["A team project for my distributed and cloud computing course, hosted on Microsoft Azure.",
+      "Most of my commits are in the Flask app, the borrow and return pages, and the SQL setup."],
+    facts: "Python, Flask, SQL Server, Azure. Spring 2024.", demo: "borrow", action: "Borrow something" },
+  { id: "online-movie-store", title: "Online movie store", lead: "A relational database for renting and buying movies, with a Java app on top.",
+    points: ["Three of us took it from an ER model to normalized tables, up to BCNF.",
+      "A Java menu creates the tables, fills them and runs the queries."],
+    facts: "Oracle SQL, Java. Team of three, 2023.", demo: "movies", action: "Ask the database" },
+  { id: "rental-book-app", title: "RentalBookApp", lead: "A desktop bookstore where spending turns silver customers into gold ones.",
+    points: ["Four of us built it in JavaFX. Owners manage books and customers, and customers buy books and earn points.",
+      "Silver and Gold are separate classes, using the State design pattern, so the tier changes itself."],
+    facts: "Java, JavaFX, UML. Team of four, summer 2023.", demo: "points", action: "Reach Gold", link: ["Read the code", "https://github.com/munevvercoskun/RentalBookApp"] },
+  { id: "risc-cpu", title: "RISC CPU in VHDL", lead: "A small processor, built one part at a time.",
+    points: ["Registers first, then the ALU, memory, data path, control unit and reset circuit.",
+      "I tested each part with simulated waveforms before joining it to the next."],
+    facts: "VHDL on an FPGA development system. Coursework, 2023.", demo: "cpu", action: "Drive the registers" },
+];

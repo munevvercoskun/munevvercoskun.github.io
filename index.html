@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Munevver Coskun</title>
+<meta name="claude:search" content="Personal portfolio and resume website of Munevver Coskun, a computer engineering graduate. A dark garnet gemstone turns in 3D in front of her name, breaks into eight pieces as the visitor scrolls, and a gold line of light leads past one project per piece. Wine, garnet and champagne colours, with working demos, a timeline of work experience drawn in light, and a resume.">
+<meta name="description" content="Munevver Coskun, computer engineering graduate in the Toronto area. Backends, web apps, machine learning and network security.">
+<meta name="theme-color" content="#16060f">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loader" role="status" aria-label="Loading">
+  <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="track" cx="100" cy="100" r="80"/><circle class="lit" id="lit" cx="100" cy="100" r="80" pathLength="1"/></svg>
+</div>
+<script>document.documentElement.classList.add("js");setTimeout(()=>document.documentElement.classList.add("ready"),9000)</script>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="spark" aria-hidden="true"><span></span></div>
+
+<header class="top">
+  <a class="brand" href="#start">Munevver Coskun</a>
+  <nav aria-label="Main">
+    <a href="#experience">Experience</a>
+    <a href="#resume">Resume</a>
+    <a href="https://github.com/munevvercoskun">GitHub</a>
+    <a href="https://www.linkedin.com/in/munevver-coskun-9b6836251/">LinkedIn</a>
+  </nav>
+</header>
+<nav class="rail" id="rail" aria-label="Projects"></nav>
+
+<main>
+  <section class="hero" id="start">
+    <h1>Munevver Coskun</h1>
+    <p class="role">Computer engineering graduate in the Toronto area, with an education in network security. I build backends, web apps and machine learning projects.</p>
+    <p class="hint">Scroll to break the stone</p>
+  </section>
+
+  <section class="say" id="about">
+    <p class="fade">Eight pieces, eight projects. Follow the light and I'll put it back together.</p>
+  </section>
+
+  <div id="projects"></div>
+
+  <section class="work" id="experience" aria-labelledby="workTitle">
+    <div class="hold">
+      <h2 id="workTitle">Experience</h2>
+      <div class="roles">
+        <article data-row="MAX" data-from="2024.33" data-to="2025" data-fade="2026">
+          <div><h3>React Developer</h3><p class="when">MAX, remote. May 2024 to 2025</p></div>
+          <ul>
+            <li>Built reusable React components that were shared across projects, so features could be shipped faster.</li>
+            <li>Wrote the Node.js and Express endpoints behind those features.</li>
+            <li>Added address lookup with OpenStreetMap Nominatim, and interface parts with Chakra UI, to apps that were already running.</li>
+            <li>Worked with the UX team in sprints, with code review and CI/CD, across the web app and mobile app repositories.</li>
+          </ul>
+        </article>
+        <article data-row="Daycare startup" data-from="2025.75" data-to="2025.84">
+          <div><h3>Data Analyst and Presenter</h3><p class="when">Early childhood education startup, freelance. October 2025</p></div>
+          <ul>
+            <li>Collected public government data on two established daycares and charted local demand for childcare against its supply.</li>
+            <li>Ran a growth forecast in Python, and turned the results into visuals anyone could follow.</li>
+            <li>Did it all in one week, then presented it to potential investors myself.</li>
+          </ul>
+        </article>
+        <article data-row="National event" data-from="2024" data-to="2025" data-fade="2026">
+          <div><h3>Lead Event Coordinator</h3><p class="when">Canadian Turkish Friendship Community, volunteer. January 2024 to 2025</p></div>
+          <ul>
+            <li>Ran a national networking event for more than 200 university students, on schedule and within budget.</li>
+            <li>Owned the scope, logistics, budget and vendors, and found the sponsorship money.</li>
+            <li>Coordinated teams in Vancouver, Mississauga and Ottawa.</li>
+          </ul>
+        </article>
+        <article data-row="Mentoring" data-from="2022.67" data-to="2025.33">
+          <div><h3>Women in Engineering Mentor</h3><p class="when">Toronto Metropolitan University, volunteer. September 2022 to April 2025</p></div>
+          <ul>
+            <li>Mentored more than 10 engineering students in software development, algorithms and career skills.</li>
+            <li>Designed and ran workshops, including "Elevator Pitch" and "Welcome to TMU".</li>
+          </ul>
+        </article>
+        <article data-row="Starbucks" data-from="2019.17" data-to="2026.75" data-main>
+          <div><h3>Barista, trained in stock and ordering</h3><p class="when">Starbucks, part-time. March 2019 to September 2026</p></div>
+          <ul>
+            <li>When COVID slowed the store down, my supervisor used the time to train me informally for the supervisor role.</li>
+            <li>I learned to plan what to thaw, count the stock, and enter it in the system used for forecasting and future orders.</li>
+            <li>That is demand forecasting from the supply side: what's on the shelf, what will sell, and what to order next.</li>
+            <li>I worked there through my whole degree.</li>
+          </ul>
+        </article>
+      </div>
+      <div class="years" id="years"></div>
+    </div>
+  </section>
+
+  <section class="resume" id="resume">
+    <div class="wrap">
+      <div class="intro">
+        <h2>The one-minute version</h2>
+        <p>I finished my B.Eng. at Toronto Metropolitan University in 2025. I've built React and Node.js features at work and Flask, Java and database projects at school. Right now I'm rebuilding my capstone from scratch with security as the main goal. I'm looking for software, cloud or AI roles in the Toronto area or remote in Canada.</p>
+      </div>
+
+      <div class="cols">
+        <div>
+          <h3>Experience</h3>
+          <ul class="brief">
+            <li><b>Data Analyst and Presenter, freelance</b><span>October 2025</span></li>
+            <li><b>React Developer, MAX</b><span>May 2024 to 2025</span></li>
+            <li><b>Barista, trained in stock and ordering, Starbucks</b><span>March 2019 to September 2026</span></li>
+          </ul>
+          <h3>Leadership</h3>
+          <ul class="brief">
+            <li><b>Lead Event Coordinator, Canadian Turkish Friendship Community</b><span>January 2024 to 2025</span></li>
+            <li><b>Women in Engineering Mentor, TMU</b><span>September 2022 to April 2025</span></li>
+          </ul>
+          <p><a href="#experience">See what I did in each role</a></p>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <dl>
+            <dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, SQL, C, VHDL</dd>
+            <dt>Web and APIs</dt><dd>React, Node.js, Express, Flask, SQLAlchemy, REST, OpenAPI</dd>
+            <dt>Data and ML</dt><dd>PostgreSQL, MySQL, SQL Server, Oracle, NumPy, pandas, scikit-learn, Matplotlib</dd>
+            <dt>Cloud and tools</dt><dd>Google Cloud, Microsoft Azure, Docker Compose, GitHub Actions, Linux, Git, Claude Code</dd>
+          </dl>
+          <h3>Education</h3>
+          <article>
+            <h4>B.Eng. Computer Engineering, minor in Computer Science</h4>
+            <p class="when">Toronto Metropolitan University, September 2019 to June 2025</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="contact">
+    <div class="fade">
+      <h2>Say hello</h2>
+      <div id="reach"></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="try" aria-label="Project demo">
+  <button type="button" id="shut">Close</button>
+  <div class="demo" id="demo"></div>
+</dialog>
+
+<script src="lib/three.js"></script>
+<script src="projects.js"></script>
+<script src="demos.js"></script>
+<script src="page.js"></script>
+<script src="stone.js"></script>
+</body>
+</html>
