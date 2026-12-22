@@ -40,7 +40,7 @@ const PAGE = { S: 0, active: -1 };
   function showWork() {
     const r = work.getBoundingClientRect(), run = r.height - innerHeight, p = clamp(-r.top / run) * roles.length, live = r.top < innerHeight * .5, at = Math.min(roles.length - 1, Math.floor(p));
     degree.style.setProperty("--g", clamp(p * 3));
-    roles.forEach((a, i) => { const x = p - i, o = clamp(Math.min(i ? x * 6 : 1, i < roles.length - 1 ? (1 - x) * 6 : 1)); a.style.setProperty("--o", o); a.inert = o < .3; rows[i].style.setProperty("--g", clamp(x / (i === roles.length - 1 ? .8 : .5))); live && i === at ? rows[i].setAttribute("aria-current", "true") : rows[i].removeAttribute("aria-current"); });
+    roles.forEach((a, i) => { const x = p - i; a.style.setProperty("--o", +(i === at)); a.inert = i !== at; rows[i].style.setProperty("--g", clamp(x / (i === roles.length - 1 ? .8 : .5))); live && i === at ? rows[i].setAttribute("aria-current", "true") : rows[i].removeAttribute("aria-current"); });
   }
 
   let keys = [];

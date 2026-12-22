@@ -79,7 +79,8 @@ main,.top{position:relative;z-index:2}
 .roles{flex:1;position:relative;margin-top:clamp(14px,6vh,72px)}
 .roles article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px clamp(30px,5vw,80px)}
 .js .roles article{position:absolute;inset:0;align-content:start;opacity:var(--o,0);filter:blur(calc((1 - var(--o,0))*12px));translate:0 calc((1 - var(--o,0))*22px)}
-.js .roles article[inert]{visibility:hidden}
+.js .roles article{transition:opacity .5s .2s,filter .5s .2s,translate .5s .2s}
+.js .roles article[inert]{visibility:hidden;transition:opacity .22s,filter .22s,translate .22s,visibility 0s .22s}
 .roles h3{font-size:clamp(38px,4.9vw,74px);margin-bottom:14px;text-wrap:balance}
 .roles .when{font-size:17px}
 .roles ul{list-style:none;padding:0}.roles li{margin-bottom:12px;max-width:58ch}
